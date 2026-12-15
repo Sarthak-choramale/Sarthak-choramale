@@ -1,16 +1,108 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Sarthak-choramale/Sarthak-choramale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Animated Wave Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sarthak%20Choramale&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Problem%20Solver&descAlignY=60&descSize=20&animation=fadeIn" />
 
-Here are some ideas to get you started:
+<!-- Typing Animation -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hey+There!+I'm+Nikhil+Thakur;C%2B%2B+%7C+DSA+%7C+Full+Stack+Dev;Learning+Agents+and+Genai;Open+to+Collaborate+%26+Build+Cool+Stuff!" alt="Typing SVG" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<!-- Profile Views + Followers -->
+<p>
+  <img src="https://komarev.com/ghpvc/?username=nikdotdev&label=Profile+Views&color=a855f7&style=for-the-badge" alt="views" />
+  <img src="https://img.shields.io/github/followers/nikdotdev?label=Followers&style=for-the-badge&color=a855f7&labelColor=1a1a2e" alt="followers" />
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Dev-a855f7?style=for-the-badge&labelColor=1a1a2e" />
+</p>
+
+</div>
+
+---
+
+## About Me
+
+```typescript
+const nikhil = {
+  name        : "Nikhil Thakur",
+  username    : "nikdotdev",
+  location    : "India 🇮🇳",
+  currently : "Learning Genai & Agentic Stuffs",
+  askMeAbout  : ["DSA", "Web Dev", "Projects", "C++"],
+  funFact     : "More famous on X & Instagram than GitHub",
+  email       : "thakur.nikhil200706@gmail.com"
+};
+```
+
+---
+
+## Tech Stack
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
+</p>
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react&theme=dark" />
+</p>
+
+### Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis&theme=dark" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,notion,replit&theme=dark" />
+</p>
+
+### AI Companions
+<p>
+  <img src="https://raw.githubusercontent.com/MONSTERBOY110/MONSTERBOY110/main/icons/claude-color.png" width="40" title="Claude" />
+  <img src="https://raw.githubusercontent.com/MONSTERBOY110/MONSTERBOY110/main/icons/openai.png" width="40" title="ChatGPT" />
+  <img src="https://raw.githubusercontent.com/MONSTERBOY110/MONSTERBOY110/main/icons/gemini-color.png" width="40" title="Gemini" />
+  <img src="https://raw.githubusercontent.com/MONSTERBOY110/MONSTERBOY110/main/icons/githubcopilot.png" width="40" title="GitHub Copilot" />
+</p>
+
+---
+
+## GitHub Stats
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=nikdotdev&theme=tokyonight&border_radius=15&border=a855f7&background=0D1117" width="48%" alt="streak"/>
+<br/><br/>
+
+</div>
+
+---
+
+
+## Activity Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nikdotdev&bg_color=0d1117&color=a855f7&line=7c3aed&point=ffffff&area=true&hide_border=false&border_color=a855f7&radius=15" width="95%" alt="activity graph"/>
+</div>
+
+
+## Connect With Me
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Gmail-thakur.nikhil200706%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:thakur.nikhil200706@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-nikdotdev-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e)](https://github.com/nikdotdev)
+
+</div>
+
+
+<div align="center">
+
+<!-- Footer Wave -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+
+**⭐ Drop a star on any repo you find interesting — it means a lot!**
+
+</div>
